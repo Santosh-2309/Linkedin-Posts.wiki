@@ -1,0 +1,1 @@
+https://www.linkedin.com/posts/santoshhiremath_powerbi-dataanalytics-businessintelligence-activity-7305262634214268928-fHOw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAXZAOIBYwnPiU9YKQYzgadswWGeKf-v0zg
