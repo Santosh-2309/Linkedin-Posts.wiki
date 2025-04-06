@@ -1,0 +1,2 @@
+[Welcome to the Linkedin-Posts wiki!
+](https://www.linkedin.com/posts/santoshhiremath_powerbi-microsoftpowerbi-dataanalytics-activity-7304312648240705536-YboK?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAXZAOIBYwnPiU9YKQYzgadswWGeKf-v0zg)
